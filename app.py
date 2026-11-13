@@ -1,0 +1,6 @@
+def get_message():
+    return "Hello! My AWS CodeDeploy application is running successfully."
+
+
+if __name__ == "__main__":
+    print(get_message())
