@@ -1,3 +1,4 @@
+
 version: 0.2
 
 phases:
@@ -10,3 +11,11 @@ phases:
   build:
     commands:
       - python -m pytest -v
+
+artifacts:
+  files:
+    - app.py
+    - test_app.py
+    - requirements.txt
+    - appspec.yml
+
