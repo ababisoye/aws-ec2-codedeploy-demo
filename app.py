@@ -1,5 +1,5 @@
 def get_message():
-    return "Hello! My Second automated AWS CI/CD pipeline is working."
+    return "Hello! My Third automated AWS CI/CD pipeline is working."
 
 
 if __name__ == "__main__":
