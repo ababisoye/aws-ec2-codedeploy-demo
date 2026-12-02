@@ -1,5 +1,5 @@
 def get_message():
-    return "Hello! My AWS CodeDeploy application is running successfully."
+    return "Hello! My First automated AWS CI/CD pipeline is working."
 
 
 if __name__ == "__main__":
