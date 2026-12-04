@@ -2,4 +2,4 @@ from app import get_message
 
 
 def test_get_message():
-    assert get_message() == "Hello! My Third  automated AWS CI/CD pipeline is working."
+    assert get_message() == "Hello! My Forth  automated AWS CI/CD pipeline is working."
